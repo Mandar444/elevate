@@ -1,4 +1,23 @@
 {
-  "sponsors": [],
+  "sponsors": [
+    {
+      "name": "Unstop",
+      "role": "Powered by",
+      "logo": "/assets/partners/unstop-white.png",
+      "url": "https://unstop.com/"
+    },
+    {
+      "name": "Balaji Wafers",
+      "role": "Snacking Partner",
+      "logo": "/assets/partners/balaji.svg",
+      "url": "https://www.balajiwafers.com/"
+    },
+    {
+      "name": "Keploy",
+      "role": "Partner",
+      "logo": "/assets/partners/keploy.svg",
+      "url": "https://keploy.io/"
+    }
+  ],
   "communityPartners": []
 }

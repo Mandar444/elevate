@@ -1,10 +1,10 @@
 {
-  "status": "planned",
-  "plannedOpenDate": "2026-09-12",
-  "closeDate": "2026-12-01",
+  "status": "submissions",
+  "closeDate": "2026-12-22T23:59:00+05:30",
+  "shortlistDate": "2026-12-25",
   "timezone": "Asia/Kolkata",
   "links": {
-    "neural": null,
-    "startup": null
+    "neural": "https://unstop.com/p/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1848789",
+    "startup": "https://unstop.com/p/startup-smackdown-business-pitching-competition-elevate-30-elevate-30-vijaybhoomi-university-1848794"
   }
 }

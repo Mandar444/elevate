@@ -1,6 +1,41 @@
 {
   "editions": [
-    { "year": 2024, "judges": [], "guests": [], "photos": [] },
-    { "year": 2025, "judges": [], "guests": [], "photos": [] }
+    {
+      "year": 2024,
+      "judges": [],
+      "guests": [],
+      "photos": []
+    },
+    {
+      "year": 2025,
+      "judges": [],
+      "guests": [],
+      "photos": [
+        {
+          "src": "/assets/archive/2025/awards.jpg",
+          "alt": "A team receiving a trophy on stage at Elevate 2025",
+          "caption": "The moments worth building for.",
+          "credit": "Vijaybhoomi PR & Media archive"
+        },
+        {
+          "src": "/assets/archive/2025/pitch.jpg",
+          "alt": "Students presenting their idea at Startup Smackdown in 2025",
+          "caption": "An idea. A pitch. A room listening.",
+          "credit": "Vijaybhoomi PR & Media archive"
+        },
+        {
+          "src": "/assets/archive/2025/audience.jpg",
+          "alt": "Students gathered in the auditorium at Elevate 2025",
+          "caption": "The campus comes together.",
+          "credit": "Vijaybhoomi PR & Media archive"
+        },
+        {
+          "src": "/assets/archive/2025/campus.jpg",
+          "alt": "Elevate 2025 event display outside the university building",
+          "caption": "Where the second chapter began.",
+          "credit": "Vijaybhoomi PR & Media archive"
+        }
+      ]
+    }
   ]
 }

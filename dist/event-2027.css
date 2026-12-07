@@ -1,0 +1,48 @@
+/* Current event details, partner identities and a lightweight photographic archive. */
+.event-rounds{position:relative;padding:88px max(6vw,24px);background:linear-gradient(90deg,#f3e5c7ef,#f6ecd8ed),url('/assets/chapters/parchment-atlas.webp') center/cover;color:#30200f;border-block:2px solid #a17a42}
+.event-rounds .section-heading{max-width:1200px;margin:0 auto 36px;gap:30px}
+.event-rounds h2{font-family:var(--font-display,'Lilita One',sans-serif);font-size:clamp(32px,5vw,64px);line-height:1.02;color:#30200f;text-shadow:none}
+.event-rounds h2 em{color:#732e28;font-style:normal}
+.event-rounds .section-heading p{color:#493521;max-width:330px}
+.round-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.round-card{position:relative;padding:32px;border:1px solid #927145;border-top:5px solid #9a4532;border-radius:12px;background:#fff6e4;box-shadow:0 7px 0 #b99b6d44;color:#30200f}
+.round-card:nth-child(2){border-top-color:#31554d;background:#f5f2e7}
+.round-tag{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;color:#7b3024;margin-bottom:18px}
+.round-card:nth-child(2) .round-tag{color:#235047}
+.round-card h3{font-family:var(--font-display,'Lilita One',sans-serif);font-size:clamp(23px,2.7vw,32px);color:#30200f;margin:0 0 16px;text-shadow:none}
+.round-card p,.finals-fee,.theme-strip p{font-size:16px;line-height:1.7;color:#473725}
+.round-card dl{margin:25px 0 0;padding-top:16px;border-top:1px solid #bca47d}
+.round-card dl div{display:flex;justify-content:space-between;gap:15px;margin-top:9px;font-size:14px;line-height:1.5}
+.round-card dt{color:#5d4530}.round-card dd{margin:0;font-weight:750;text-align:right;color:#30200f}
+.theme-strip{max-width:1200px;margin:40px auto 0}.theme-strip>span{font-size:12px;font-weight:800;letter-spacing:.12em;color:#543a20}
+.theme-strip ul{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:18px 0}
+.theme-strip li{padding:9px 16px;background:#294b43;color:#fff4da;border-radius:6px;font-weight:700;font-size:14px;box-shadow:0 3px 0 #192e28}
+.finals-fee{max-width:1200px;margin:32px auto 0;padding:18px 22px;border-left:4px solid #9b6c2e;background:#fff6e4c9}
+.finals-fee strong{display:block;color:#30200f;margin-bottom:6px}
+.alliance-hall .sponsor-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.alliance-hall .confirmed-partner{display:flex;flex-direction:column;align-items:stretch;gap:0;min-height:265px;padding:24px;border:1px solid #d9b66c88;border-top:4px solid #e5c06d;border-radius:12px;background:linear-gradient(145deg,#244b43,#102c28);box-shadow:0 10px 25px #0003;text-decoration:none;transition:transform .2s,border-color .2s}
+.alliance-hall .confirmed-partner:hover{transform:translateY(-4px);border-color:#ffe2a0}
+.alliance-hall .partner-role{display:block;color:#ffe3a2;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;text-align:center;min-height:28px}
+.alliance-hall .partner-logo{display:flex;align-items:center;justify-content:center;flex:1;padding:20px 10px;min-height:145px}
+.alliance-hall .partner-logo img{width:100%;height:108px;max-width:235px;object-fit:contain;filter:none;background:none;margin:0}
+.alliance-hall .partner-name{display:flex;justify-content:space-between;align-items:center;padding-top:15px;border-top:1px solid #ffffff26;color:#fff7e8;font-size:17px;font-weight:750}
+.alliance-hall .confirmed-partner[href="https://keploy.io/"] .partner-logo{border-radius:8px;background:#fff9ed;margin:12px 0;padding:12px;min-height:120px}
+.alliance-hall .confirmed-partner[href="https://keploy.io/"] .partner-logo img{height:80px}
+.alliance-hall [hidden]{display:none!important}.alliance-note a{color:#ffe4a0;text-underline-offset:4px}
+.partner-credits{max-width:1200px;margin:25px auto 0;font-size:12px;color:#ddded0}.partner-credits summary{cursor:pointer}.partner-credits p{font-size:12px;line-height:1.6;max-width:680px}.partner-credits a{color:inherit;text-decoration:underline}
+.archive-source{display:flex;justify-content:space-between;align-items:center;gap:28px;margin-top:30px;padding:30px;border:1px solid #b29466;border-radius:12px;background:#fff5df;color:#332416}
+.archive-source h3{font-size:26px;margin:12px 0;color:#332416;text-shadow:none}.archive-source p{color:#56432c;max-width:600px;line-height:1.6}.archive-source .button{flex-shrink:0}
+.archive-year-note{grid-column:1/-1;padding:26px;border-left:4px solid #8e5736;background:#fff3d8;color:#46331f;line-height:1.7}
+.archive-gallery:empty{display:none}.archive-gallery .archive-photo img{aspect-ratio:4/3;object-fit:cover}
+.archive-reel{max-width:800px;margin:35px auto 0}.archive-reel video{display:block;width:100%;max-height:520px;border-radius:12px;background:#172820}.archive-reel figcaption{padding:12px 0;color:#46331f}
+.registration-window p{font-size:14px;margin:8px 0 0}.registration-note{line-height:1.6}.event-facts strong{line-height:1.4}
+@media(max-width:1020px){.desktop-nav{grid-template-columns:repeat(4,minmax(0,1fr))!important}.alliance-hall .sponsor-grid{gap:14px}.alliance-hall .confirmed-partner{padding:18px}.alliance-hall .partner-name{font-size:15px}}
+@media(max-width:700px){.event-rounds{padding:56px 20px}.event-rounds .section-heading{display:block}.event-rounds .section-heading p{margin-top:18px}.round-grid{grid-template-columns:1fr;gap:22px}.round-card{padding:24px}.round-card dl div{display:block}.round-card dd{text-align:left;margin-top:3px}.alliance-hall .sponsor-grid{grid-template-columns:1fr}.alliance-hall .confirmed-partner{max-width:430px;width:100%;margin:auto;min-height:240px}.alliance-hall .partner-logo img{height:100px}.archive-source{display:block;padding:24px}.archive-source .button{margin-top:18px}.finals-fee{padding:17px}.theme-strip li{font-size:13px;padding:8px 12px}}
+.home-page .alliance-hall .confirmed-partner .partner-role{color:#ffe3a2!important;text-shadow:none!important}
+.home-page .alliance-hall .confirmed-partner .partner-name,.home-page .alliance-hall .confirmed-partner .partner-name span{color:#fff7e8!important;text-shadow:none!important}
+.home-page .alliance-hall .alliance-note a,.home-page .alliance-hall .partner-credits,.home-page .alliance-hall .partner-credits a{color:#3a291a!important}
+.home-page .alliance-hall .roster-heading>span{color:#4a321b!important}
+@media(prefers-reduced-motion:reduce){.alliance-hall .confirmed-partner{transition:none}.alliance-hall .confirmed-partner:hover{transform:none}}
+
+.archive-preview{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:50px;padding:72px max(6vw,24px);background:linear-gradient(95deg,#f5e9d0f5,#f5e9d0d9),url('/assets/chapters/parchment-atlas.webp') center/cover;border-block:1px solid #a17a42;color:#30200f}.archive-preview h2{font-family:'Lilita One',sans-serif;font-size:clamp(34px,4.6vw,60px);line-height:1.05;margin:20px 0;color:#30200f;text-shadow:none}.archive-preview p{font-size:17px;line-height:1.7;color:#4d3821;max-width:420px;margin:0 0 25px}.archive-preview-image{display:block;border:8px solid #fff1d7;border-radius:10px;box-shadow:0 8px 0 #5e3e24,0 20px 35px #39240f33;overflow:hidden;transform:rotate(1deg)}.archive-preview-image img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}.archive-preview .section-coordinate{color:#6f3b25}.archive-reel{max-width:500px}.archive-reel video{aspect-ratio:9/16;max-height:560px;object-fit:contain}.archive-page .archive-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.archive-photo figcaption{line-height:1.5}
+@media(max-width:700px){.archive-preview{grid-template-columns:1fr;gap:32px;padding:52px 22px}.archive-preview-image{transform:none}.archive-page .archive-gallery{grid-template-columns:1fr}.archive-reel{margin-inline:0}.archive-preview .button{font-size:17px}}
