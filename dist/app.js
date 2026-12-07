@@ -58,4 +58,5 @@ import('./world.js').then(async({createWorld})=>{
  if(world){world.setProgress(progress);world.setActive(!outside);ui.apply();}
 }).catch(()=>{body.classList.add('world-failed');document.querySelector('#scene-status').textContent='Using the illustrated view. All event details are available.';});
 const hashIndex={'#village':0,'#hackathon':1,'#pitch':2,'#quest':3};
-if(location.hash in hashIndex)requestAnimationFrame(()=>{if(!compact.matches)scrollTo({top:layout.origin+layout.range/3*hashIndex[location.hash],behavior:'instant'});});
+const historyTraversal=performance.getEntriesByType('navigation')[0]?.type==='back_forward';
+if(!historyTraversal&&location.hash in hashIndex)requestAnimationFrame(()=>{if(!compact.matches)scrollTo({top:layout.origin+layout.range/3*hashIndex[location.hash],behavior:'instant'});});

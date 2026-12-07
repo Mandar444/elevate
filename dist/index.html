@@ -1,6 +1,19 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>
+    // A fresh home visit opens at the Village. Keep anchor links and Back/Forward native.
+    (() => {
+      if ((location.hash && location.hash !== '#village') ||
+          performance.getEntriesByType('navigation')[0]?.type === 'back_forward') return;
+      const previous = history.scrollRestoration;
+      history.scrollRestoration = 'manual';
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      window.addEventListener('pageshow', () => {
+        requestAnimationFrame(() => { history.scrollRestoration = previous; });
+      }, { once: true });
+    })();
+  </script>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#e8d8b7">
   <title>Elevate 3.0 — The Clash of Ideas | Hackathon & Business Pitch</title>
   <meta name="description" content="Enter the world of Elevate 3.0. Discover Neural Nexus Hackathon, the AI/ML hackathon, and Startup Smackdown, the business pitching competition at Elevate 3.0.">

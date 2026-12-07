@@ -3,10 +3,27 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {runInNewContext} from 'node:vm';
 import {deploymentOrigin,metadataForOrigin} from './prepare-deploy.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),dist=path.join(root,'dist');
 const pages=[['/','index.html'],['/neural-nexus/','neural-nexus/index.html'],['/startush-smackdown/','startush-smackdown/index.html'],['/past-editions/','past-editions/index.html'],['/contact/','contact/index.html'],['/404.html','404.html']];
 const entries=new Map(pages.map(([route,file])=>[route,fs.readFileSync(path.join(dist,file),'utf8')]));
+// Run the actual head script. Home entry must not take over shared links or history traversal.
+const homeEntry=entries.get('/').match(/<head>\s*<script>([\s\S]*?)<\/script>/)[1];
+for(const [hash,type,startsAtVillage] of [
+ ['', 'navigate', true],['', 'reload', true],['#village','reload',true],
+ ['#partners','navigate',false],['#intel','reload',false],['#hackathon','navigate',false],
+ ['','back_forward',false],['#village','back_forward',false],
+]){
+ const history={scrollRestoration:'auto'},scrolls=[],frames=[];let onShow;
+ runInNewContext(homeEntry,{history,location:{hash},performance:{getEntriesByType:()=>[{type}]},
+  window:{scrollTo:p=>scrolls.push(p.top),addEventListener:(event,cb)=>{if(event==='pageshow')onShow=cb;}},
+  requestAnimationFrame:cb=>frames.push(cb)});
+ assert.deepEqual(scrolls,startsAtVillage?[0]:[]);
+ assert.equal(history.scrollRestoration,startsAtVillage?'manual':'auto');
+ onShow?.();frames.forEach(cb=>cb());assert.equal(history.scrollRestoration,'auto');
+}
+for(const [route,html] of entries)if(route!=='/')assert.ok(!html.includes(homeEntry),'Village entry must only apply at home');
 for(const [route,html] of entries){
  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
  assert.equal(ids.length,new Set(ids).size,`Duplicate IDs on ${route}`);
